@@ -1,0 +1,19 @@
+.cardetail{
+    width: 500px;
+    height: 200px;
+    background-color: aqua;
+    border: 2px solid black;
+}
+.nocardetail{
+    width: 500px;
+    height: 200px;
+    background-color: aqua;
+    border: 2px solid black;
+
+}
+.detail{
+    width: 500px;
+    height: 250px;
+    background-color: fuchsia;
+    border: 2px solid black;
+}

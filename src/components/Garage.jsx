@@ -7,11 +7,14 @@
 //We can pass the multiple data using props //
 
 import Car from "./Car";
+
 function Garage(){
     // const brand = "Ford";
     // const clour = "Black"
     //we can also give props in object // 
     const CarInfo = {brand :"Ford",clour:"Red"}
+
+    
     return(
         <>
         <h2>Who lived Inside my Garage?</h2>
@@ -19,6 +22,7 @@ function Garage(){
         {/* The above pass the brand name to Car component */}
         <Car CarInfo = {CarInfo}/>
         {/* Now we can pass the object instead of brand and colour */}
+        
         </>
       
     )
