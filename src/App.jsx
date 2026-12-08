@@ -8,6 +8,8 @@ import Garage from './components/Garage'
 import ConditionalRendring from './components/ConditionalRendring'
 import List from './components/List'
 import ExampleOfList from './components/ExampleOfList'
+import State from './components/State'
+import UseStateExample from './components/UseStateExample'
 
 
 
@@ -16,11 +18,16 @@ function App() {
 
   return (
     <>
-      <Garage/>
+    {/* Components , props , Condtional Rendring */}
+      {/* <Garage/>
     
       <ConditionalRendring/>
       <List/>
-      <ExampleOfList/>
+      <ExampleOfList/> */}
+
+      {/* State and useState */}
+      <State/>
+      <UseStateExample/>
      
       
     </>
