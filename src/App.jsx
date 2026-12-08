@@ -6,6 +6,10 @@ import './App.css'
 import Car from './components/Car'
 import Garage from './components/Garage'
 import ConditionalRendring from './components/ConditionalRendring'
+import List from './components/List'
+import ExampleOfList from './components/ExampleOfList'
+
+
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,6 +19,9 @@ function App() {
       <Garage/>
     
       <ConditionalRendring/>
+      <List/>
+      <ExampleOfList/>
+     
       
     </>
 
