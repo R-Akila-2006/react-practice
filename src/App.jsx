@@ -10,6 +10,10 @@ import List from './components/List'
 import ExampleOfList from './components/ExampleOfList'
 import State from './components/State'
 import UseStateExample from './components/UseStateExample'
+import MulitipleHookState from './components/MulitipleHookState'
+import UpdatingObject from './components/UpdatingObject'
+import EaxmpleOfUpdatingObject from './components/ExampleOfUpdatingObject'
+import UpdateArray from './components/UpdateArray'
 
 
 
@@ -26,9 +30,18 @@ function App() {
       <ExampleOfList/> */}
 
       {/* State and useState */}
-      <State/>
-      <UseStateExample/>
-     
+      {/* <State/>
+      <UseStateExample/> */}
+
+
+      {/* MultipleHookState and state with Object and Updating object */}
+      {/* <MulitipleHookState/>
+      <UpdatingObject/>
+      <EaxmpleOfUpdatingObject/> */}
+
+
+      {/* Update Array in state */}
+      <UpdateArray/>
       
     </>
 
